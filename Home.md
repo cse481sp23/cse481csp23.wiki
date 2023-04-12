@@ -5,4 +5,5 @@ See the [course webpage](https://sites.google.com/cs.washington.edu/cse481c-sp23
 ## Week 3
 - [[Getting set up]]
 - [[Lab 1: Basic ROS tutorials]]
+- [[Lab 2: Getting started with the Stretch simulator]]
 
