@@ -1,0 +1,4 @@
+In this lab you will get started on learning to operate the Stretch robot with ROS, by completing the first four [Stretch ROS](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/) tutorials.
+* Run the Stretch robot simulator, as described in the [Stretch Gazebo Basics tutorial](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/gazebo_basics/).
+* Move the simulated Stretch robot through [keyboard-based teleoperation](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/teleoperating_stretch/).
+* Inspect the different topics and messages that are available when the simulator is running, as described in the [Internal State of Stretch](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/internal_state_of_stretch/) tutorial.
