@@ -1,11 +1,13 @@
 # ROS tutorials
 
-In this lab, you will do the basic [ROS tutorials](https://wiki.ros.org/ROS/Tutorials).
-We have a few twists on it for you to follow:
+In this lab, you will complete all of the [beginner-level ROS tutorials](https://wiki.ros.org/ROS/Tutorials).
+See notes below about modifications you will need to make to the tutorials to make them work in ROS 1 Noetic.
+
+You can skip the C++ tutorials if you want (#11, #14), with the understanding that you could come back to them if needed.
 
 Important notes:
+- We are using ROS 1 Noetic
 - We are using the catkin build system, not rosbuild
-- We are using ROS Noetic
 
 # `catkin_make` vs. `catkin`
 There are two tools for using catkin: `catkin_make` and `catkin` (aka [catkin tools](http://catkin-tools.readthedocs.io/en/latest/)).
