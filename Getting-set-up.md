@@ -77,7 +77,7 @@ You can install Ubuntu 20.04 on your own computer.
 You can search online for how to do this or ask the course staff for help.
 
 ## Ubuntu 20.04 setup
-If you have installed Ubuntu 20.04 via dual-booting or a virtual machine, follow the [course software installation instructions](https://github.com/robotic-picker-sp22/fetch-picker/tree/noetic-devel/course_setup).
+If you have installed Ubuntu 20.04 via dual-booting or a virtual machine, follow the [course software installation instructions](https://github.com/cse481sp23/cse481csp23/tree/noetic-devel/course_setup).
 
 ---
 Next: [[Lab 1: Basic ROS tutorials]]
