@@ -1,0 +1,1 @@
+Complete all of the Basic level [Stretch Body Tutorials](https://docs.hello-robot.com/0.2/stretch-tutorials/stretch_body/): Introduction, Command line Tools, Stretch Body API, Robot Motion, and Robot Sensors. Note that you will need to SSH to the robot for these tutorials. Talk to TAs to get the credentials info for your team's account on the Stretch robot.
