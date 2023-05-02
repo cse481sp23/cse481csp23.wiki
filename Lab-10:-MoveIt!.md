@@ -1,0 +1,1 @@
+Complete the [Stretch ROS Tutorial 7: MoveIt! Basics](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/moveit_basics/).
