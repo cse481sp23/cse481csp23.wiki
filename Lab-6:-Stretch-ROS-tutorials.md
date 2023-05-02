@@ -1,7 +1,7 @@
 Next, we get back to the [Stretch ROS](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/) tutorials that we started last week using the Stretch Gazebo simulator.
 * First add the utility commands myip() and setrobot() into your .bashrc as in [this example file](https://github.com/cse481sp23/cse481csp23/blob/noetic-devel/course_setup/labmachine.bash) so you can quickly switch between using the robot simulator and the real robot on the command line (e.g., `setrobot sim` or `setrobot slinky`).
 * Revisit the following tutorials from last week and try them on the real robot.
-** Tutorials 3: Move the real Stretch robot through [keyboard-based teleoperation](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/teleoperating_stretch/).
-** Tutorials 4: Inspect the [Internal State of Stretch](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/internal_state_of_stretch/) when the robot is running.
+  * Tutorials 3: Move the real Stretch robot through [keyboard-based teleoperation](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/teleoperating_stretch/).
+  * Tutorials 4: Inspect the [Internal State of Stretch](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/internal_state_of_stretch/) when the robot is running.
 * Then complete Tutorial 5 on [RViz Basics](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/rviz_basics/) on the real robot.
 * Lastly, complete Tutorial 8 on [Follow Joint Trajectory Commands](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/follow_joint_trajectory/) in simulation, and then (optionally) on the real robot.
