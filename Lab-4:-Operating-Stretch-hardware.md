@@ -1,0 +1,4 @@
+Get started on operating the Stretch 2 hardware.
+* Go through the [Stretch 2 Quick Start Guide](https://docs.hello-robot.com/0.2/stretch-tutorials/getting_started/quick_start_guide_re2/). You can skip Safety (assuming you completed Lab 3 already) and Unboxing; go over Robot Tour, Hello World Demo, and Start Coding. (You can also skip Get Plugged in, Change Credentials, and Power Down but read them carefully and remember that they are here when you need to do those things.)
+* Read the [Troubleshooting Guide](https://docs.hello-robot.com/0.2/stretch-tutorials/getting_started/troubleshooting_guide/) so you can be aware of common issues that might come up.
+* Go through the [Stretch 2 Battery Maintenance Guide](https://docs.hello-robot.com/0.2/stretch-hardware-guides/docs/battery_maintenance_guide_re2/).
