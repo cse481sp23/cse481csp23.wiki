@@ -18,6 +18,7 @@ See the [course webpage](https://sites.google.com/cs.washington.edu/cse481c-sp23
 ## Week 5
 - [[Lab 8: Perception]]
 - [[Lab 9: ArUco Markers]]
+- [[Bonus: Recording/publishing PointClouds]]
 
 ## Week 6
 - [[Lab 10: MoveIt!]]
