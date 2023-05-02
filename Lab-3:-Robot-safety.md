@@ -1,0 +1,3 @@
+Complete all safety related [Stretch tutorials](https://docs.hello-robot.com/0.2/). That includes:
+* Carefully reading the [Stretch Robot Safety Guide](https://docs.hello-robot.com/0.2/stretch-tutorials/getting_started/safety_guide/).
+* Read the [Stretch Best Practices](https://docs.hello-robot.com/0.2/stretch-tutorials/getting_started/best_practices/)  and watch the [Powered Off Video](https://youtu.be/mQdOGEksdYM) and [Powered On Video](https://youtu.be/iEaapHNfEWA).
