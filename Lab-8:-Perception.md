@@ -1,0 +1,1 @@
+Complete the [Stretch ROS Tutorial 9: Perception](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/perception/). That includes trying out the [stretch_deep_perception](https://github.com/hello-robot/stretch_ros/tree/master/stretch_deep_perception) demos on the Stretch.
