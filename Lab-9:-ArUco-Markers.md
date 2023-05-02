@@ -1,0 +1,3 @@
+Complete the [Stretch ROS Tutorial 10: ArUco Marker Detection](https://docs.hello-robot.com/0.2/stretch-tutorials/ros1/aruco_marker_detection/).
+* We can help you print new ArUco markers.
+* Make sure to test ArUco marker perception in a context relevant to your project (e.g., if you attach the marker to an object that is usually on a tabletop surface, can the robot detect the marker when positioned near the table?)
