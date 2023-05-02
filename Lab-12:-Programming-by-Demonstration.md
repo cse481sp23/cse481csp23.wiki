@@ -4,4 +4,5 @@ Next you will develop a "Programming by Demonstration" tool for Stretch.
 * You should be able to set the coordinate frame of a pose to be one of: (i) robot's start pose (i.e., world coordinates), (ii) robot's base, or (iii) an external landmark (i.e., an ArUco marker detected in the environment).
 * You should be able to command the robot with a sequence of poses, where it will go to each pose in order.
 * You can make a command line tool or a web-based tool.
+* You might find [this Stretch Forum discussion](https://forum.hello-robot.com/t/inverse-kinematics-for-base-end-effector-pose/177) useful.
 
